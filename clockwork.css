@@ -70,6 +70,15 @@ p { margin: 0 0 16px; }
 .cols.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .cols.four { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; margin-top: 28px; }
 .cols p:last-child { margin-bottom: 0; }
+.cols.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.hero > .solo { display: block; padding-top: 56px; }
+.solo > * { max-width: 800px; }
+.made { border: 2px solid var(--brass); border-radius: 14px; padding: 14px 20px; margin: 26px 0 0; }
+.say2 { max-width: 760px; }
+.shot { margin: 28px 0 0; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 8px; background: #fff; }
+.shot figcaption { font-size: 15px; color: var(--muted); margin-top: 10px; }
+.foot-note { margin: 36px 0 0; max-width: 800px; }
 .cols.two h2 { font-size: clamp(24px, 2.6vw, 31px); }
 .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 64px; align-items: start; }
 .split h3 { margin-top: 30px; }
@@ -142,7 +151,7 @@ p { margin: 0 0 16px; }
 }
 @media (max-width: 600px) {
   .w, .n { padding-left: 20px; padding-right: 20px; }
-  .cols.two, .cols.four, .year, .lessons li { grid-template-columns: minmax(0, 1fr); }
+  .cols.two, .cols.three, .cols.four, .year, .lessons li { grid-template-columns: minmax(0, 1fr); }
   .clock text { font-size: 24px; }
   .clock .lab { font-size: 25px; }
   .nest { padding: 18px 14px 14px; border-radius: 24px; }
