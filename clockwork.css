@@ -123,6 +123,8 @@ p { margin: 0 0 16px; }
 .page h1 { margin-bottom: 24px; }
 .page h2 { margin: 44px 0 12px; font-size: 28px; }
 .page .kicker { color: var(--muted); margin-bottom: 6px; }
+.page .portrait { float: right; width: 250px; height: auto; border-radius: 28px; margin: 6px 0 4px 40px; }
+.page h2 { clear: right; }
 .page .callout { font-size: 24px; font-weight: 500; line-height: 1.35; color: var(--steel); }
 
 @media (max-width: 960px) {
@@ -146,6 +148,7 @@ p { margin: 0 0 16px; }
   .nest { padding: 18px 14px 14px; border-radius: 24px; }
   .nest .nest { padding: 16px 12px 12px; margin-top: 14px; }
   .nest .n4 { padding: 14px 12px; }
+  .page .portrait { float: none; display: block; width: 220px; margin: 0 0 28px; }
   .signup { padding: 24px 20px; }
   .top10 li { grid-template-columns: 46px minmax(0, 1fr); row-gap: 2px; padding: 10px; }
   .top10 .when { grid-column: 2; }
