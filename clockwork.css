@@ -84,6 +84,11 @@ p { margin: 0 0 16px; }
 .split h3 { margin-top: 30px; }
 .cost { background: var(--steel); color: #fff; }
 .cost h2, .cost h3, .cost a { color: #fff; }
+.cost.next .band { border-top: 1px solid #484B4F; }
+.sum.bill div { padding-top: 12px; padding-bottom: 12px; flex-wrap: nowrap; }
+.sum.bill dd { font-size: 20px; white-space: nowrap; }
+.sum.bill .tot dd { font-size: 26px; }
+.split > div > .units + h3 { margin-top: 34px; }
 .cost .full { grid-column: 1 / -1; margin: 0; }
 .units { width: 100%; border-collapse: collapse; margin: 0 0 16px; }
 .units th, .units td { text-align: right; vertical-align: bottom; padding: 10px 8px; border-bottom: 1px solid #484B4F; font-weight: 400; }
